@@ -212,21 +212,21 @@ const DATA_JA = [
    {
     "type": "p",
     "level": 2,
-    "text": "リリースした楽曲は、SOUND360の公式チャンネルでプロモーションの支援を受けられます。"
+    "text": "リリースした楽曲は、Audioguys Musicの公式チャンネルでプロモーションの支援を受けられます。"
    },
    {
     "type": "buttons",
     "items": [
      {
       "text": "YouTube",
-      "handle": "@SOUND_360",
-      "href": "https://www.youtube.com/@SOUND_360",
+      "handle": "@AUDIOGUYSMUSIC",
+      "href": "https://www.youtube.com/@AUDIOGUYSMUSIC",
       "icon": "youtube-logo"
      },
      {
       "text": "Instagram",
-      "handle": "@sound360.distribution",
-      "href": "https://www.instagram.com/sound360.distribution/",
+      "handle": "@audioguysmusic",
+      "href": "https://www.instagram.com/audioguysmusic/",
       "icon": "instagram-logo"
      }
     ]

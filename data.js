@@ -212,21 +212,21 @@ const DATA = [
    {
     "type": "p",
     "level": 2,
-    "text": "발매된 음원은 SOUND360 공식 채널을 통해 홍보 지원이 가능합니다."
+    "text": "발매된 음원은 Audioguys Music 공식 채널을 통해 홍보 지원이 가능합니다."
    },
    {
     "type": "buttons",
     "items": [
      {
       "text": "YouTube",
-      "handle": "@SOUND_360",
-      "href": "https://www.youtube.com/@SOUND_360",
+      "handle": "@AUDIOGUYSMUSIC",
+      "href": "https://www.youtube.com/@AUDIOGUYSMUSIC",
       "icon": "youtube-logo"
      },
      {
       "text": "Instagram",
-      "handle": "@sound360.distribution",
-      "href": "https://www.instagram.com/sound360.distribution/",
+      "handle": "@audioguysmusic",
+      "href": "https://www.instagram.com/audioguysmusic/",
       "icon": "instagram-logo"
      }
     ]

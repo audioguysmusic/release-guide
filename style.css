@@ -30,7 +30,8 @@ h1:focus{outline:none}
 /* Header */
 header{position:sticky;top:0;z-index:10;height:var(--header);display:flex;align-items:center;gap:16px;padding:0 24px;background:rgba(250,250,250,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:12px;white-space:nowrap}
-.brand b{font-size:clamp(18px,5.6vw,20px)} /* 20px, easing to 18px only on ~320px phones so the header fits */
+/* assets/logo-white.svg is kept for a future dark header */
+.brand-logo{display:block;width:auto;height:var(--logo-h,28px)}
 .brand span{padding-left:12px;border-left:1px solid var(--line-strong);color:var(--text-2);font-size:var(--fs-ui);font-weight:500}
 .header-right{margin-left:auto;display:flex;align-items:center;gap:8px}
 .search-trigger{display:flex;align-items:center;gap:8px;width:240px;height:36px;padding:0 8px 0 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted);font-size:var(--fs-ui);transition:border-color .15s var(--ease)}
@@ -170,8 +171,6 @@ a.inline .link-arrow{width:.85em;height:.85em;margin-left:2px;vertical-align:-.0
 .social-btn>.ph:last-child{color:var(--muted)}
 
 /* Header wordmark in the company serif, "Music" a step smaller */
-.brand-serif{font-family:var(--font-serif);font-weight:600;font-variation-settings:'opsz' 72;white-space:nowrap} /* display cut of Newsreader's optical-size axis */
-.brand-serif small{font-size:.82em;font-weight:400}
 
 /* Glossary */
 .glossary{margin-top:var(--section);border-top:1px solid var(--line)}
@@ -281,7 +280,7 @@ html.mail-open{overflow:hidden} /* no scrollbar while the address cover is up */
   .article{margin:0 auto}
 }
 @media(max-width:700px){
-  :root{--header:56px;--gutter:16px;--inset:16px;--section:32px;
+  :root{--logo-h:24px;--header:56px;--gutter:16px;--inset:16px;--section:32px;
     --fs-display:30px;--fs-h1:26px;--fs-h2:18px;--fs-h3:16px;--fs-lead:16px;--fs-body:15px}
   header{gap:8px;padding:0 8px 0 16px}
   .search-trigger{width:40px;height:40px;padding:0;justify-content:center;border:0;background:none;color:var(--text)}
